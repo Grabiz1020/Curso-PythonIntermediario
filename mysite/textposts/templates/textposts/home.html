@@ -14,14 +14,13 @@
     </div>
     
     <p>      
-Olá! Meu nome é Gabriel e esse é um canto para guardar imagens e falar algumas coisas que passam pela minha cabeça.
-Só para constar, o site foi desenvolvido pensando em usuários no PC, tem gifs e imagens pesadinhas e conteúdo livre SFW. Então, sinta-se a vontade!
-Aprecie as imagens, dê uma olhada nos textos e finja que entendeu alguma coisa, aprecie o front-end (tenho certeza que está maravilhoso), mas tenha um bom surfing na web :D!.
-    </p>
+Olá! Meu nome é Gabriel e esse é um canto para guardar imagens e falar algumas coisas que passam pela minha cabeça. Basicamente um cartão postal digital.
+Só para constar, o site foi desenvolvido pensando em usuários no PC, tem gifs e imagens que não são tão otimizadas assim e conteúdo é livre SFW. Então, sinta-se a vontade!    </p>
     <img src="/media/images/site_assets/about_profile.jpg" alt=" Banner" style="width: 100%; height: 150px;">
 
-    <div class="dualcolumns">
+    <div class="triplecolumns">
     {% if image %}
+    {% if image.visible %}
     <div>
         <h2>Última Arte</h2>
         <a href="/art">
@@ -32,6 +31,7 @@ Aprecie as imagens, dê uma olhada nos textos e finja que entendeu alguma coisa,
             </div>
         </a>
     </div>
+    {% endif %}
     {% endif %}
 
     
@@ -59,6 +59,24 @@ Aprecie as imagens, dê uma olhada nos textos e finja que entendeu alguma coisa,
     </div>
     {% endif %}
     {% endif %}
+
+    <div>
+        <h2>Redes (MUDA OS LINKS)</h2>
+        <a href="https://youtube.com" target="_blank">
+            <img src="/media/images/site_assets/icons/icon_youtube.png" alt="youtube">
+        </a>
+        <a href="https://instagram.com" target="_blank">
+            <img src="/media/images/site_assets/icons/icon_instagram.png" alt="instagram">
+        </a>
+        <a href="https://linkedin.com" target="_blank">
+            <img src="/media/images/site_assets/icons/icon_linkedin.png" alt="linkedin">    
+        </a>
+        <a href="https://x.com" target="_blank">
+            <img src="/media/images/site_assets/icons/icon_twitter.png" alt="twitter">
+        </a>
+    </div>
+
+
     </div>
     
     
