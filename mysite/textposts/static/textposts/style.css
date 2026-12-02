@@ -47,7 +47,7 @@ header {
     background-color: #141414;
     color: white;
 
-    padding: 35px;
+    padding: 15px;
 }
 
 .headercontent {
@@ -65,7 +65,7 @@ main {
     max-width: 1100px;
 
     margin: 30px auto;
-    padding: 50px;
+    padding: 10px;
     color: azure;
     background-color: rgb(52, 49, 58);
     border-radius: 10px;
@@ -91,7 +91,7 @@ a {
 .button {
     text-align: center;
     display: inline-block;
-    padding: 10px 20px;
+    padding: 2px;
     background-color: #007bff;
     color: white;
     text-decoration: none;
@@ -188,6 +188,6 @@ footer {
     background-color: #252525;
     color: white;
 
-    padding: 20px;
+    padding: 10px;
     text-align: center;
 }
