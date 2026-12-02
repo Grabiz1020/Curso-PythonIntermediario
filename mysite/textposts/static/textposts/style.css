@@ -8,7 +8,7 @@
 
 /* Configurações gerais */
 body {
-    font-family: Arial, sans-serif;
+    font-family: 'Courier New', Courier, monospace, sans-serif;
     background-image: url(/media/images/site_assets/background.png);
     background-repeat: repeat;
     background-position: center center;
@@ -19,6 +19,7 @@ body {
     min-height: 100vh;
 
     display: flex;
+    letter-spacing: -1.5px;
 
     flex-direction: column;
     font-size: 19px;
@@ -86,6 +87,7 @@ p {
 
 a {
     text-decoration: none;
+    color: inherit;
 }
 
 .button {
@@ -160,11 +162,12 @@ a {
 /* My Art */
 .gallery {
     column-count: 3;
-    column-gap: 10px;
+    column-gap: 6px;
     padding-top: 10px;
 }
 .myart {
-    background-color: aquamarine;
+    outline: #0056b3;
+    background-color: rgb(61, 6, 2);
     border-radius: 15px;
     padding: 15px;
 
