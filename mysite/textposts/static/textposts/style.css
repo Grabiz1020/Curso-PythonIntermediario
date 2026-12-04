@@ -14,7 +14,7 @@ body {
     background-position: center center;
     background-attachment: fixed;
     background-size:cover;
-    color: #333;
+    color: #111016;
 
     min-height: 100vh;
 
@@ -26,16 +26,54 @@ body {
     line-height: 1.4;
 }
 
+
+/* Camada de scanlines */
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 9999;
+  
+    background: repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      transparent 2px,
+      rgba(0, 0, 0, 0.05) 3px,
+      rgba(0, 0, 0, 0.05) 4px
+    );
+  }
+  
+  /* Brilho e escurecimento nas bordas */
+  body {
+    position: relative;
+  }
+  
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 9998;
+  
+    box-shadow: inset 0 0 100px
+      rgba(0, 0, 0, 0.445);
+  
+    background: rgba(27, 53, 41, 0.13);
+  }
+  
+
 /* Antimations */
 @keyframes slideUpAnimation {
     0% { transform: translateY(100px); opacity: 0; }
     100% { transform: translateY(0); opacity: 1; }
   }
+
 /* Fonts */
 /* Regular */
 @font-face {
     font-family: 'SCE';
-    src: url('/static/fonts/textposts/SCE-PS3-RD-R-LATIN.TTF') format('truetype');
+    src: url('/static/textposts/SCE-PS3-RD-R-LATIN.TTF') format('truetype');
     font-weight: 400;
     font-style: normal;
 }
@@ -43,7 +81,7 @@ body {
 /* Bold */
 @font-face {
     font-family: 'SCE';
-    src: url('/static/fonts/textposts/SCE-PS3-RD-B-LATIN2.TTF') format('truetype');
+    src: url('/static/textposts/SCE-PS3-RD-R-LATIN.TTF') format('truetype');
     font-weight: 700;
     font-style: normal;
 }
@@ -51,18 +89,11 @@ body {
 /* Light */
 @font-face {
     font-family: 'SCE';
-    src: url('/static/fonts/textposts/SCE-PS3-RD-L-LATIN2.TTF') format('truetype');
+    src: url('/static/textposts/SCE-PS3-RD-LI-LATIN.TTF') format('truetype');
     font-weight: 300;
     font-style: normal;
 }
 
-/* Light Italic */
-@font-face {
-    font-family: 'SCE';
-    src: url('/static/fonts/textposts/SCE-PS3-RD-LI-LATIN.TTF') format('truetype');
-    font-weight: 300;
-    font-style: italic;
-}
 
 
 .slideup {
@@ -78,7 +109,7 @@ body {
 
 /* Cabeçalho */
 header {
-    background-color: #141414;
+    background-color: #111016;
     color: white;
 
     padding: 15px;
@@ -97,15 +128,13 @@ main {
 
     width: 90%;
     max-width: 1100px;
-
     margin: 30px auto;
-    padding: 10px;
+    padding: 27px;
     color: azure;
-    background-color: rgb(52, 49, 58); 
-    border-radius: 10px;
-
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    background-color: #111016; 
+    border-radius: 5px;
 }
+
 
 h1 {
     font-family: 'SCE', sans-serif;
@@ -139,27 +168,43 @@ a {
 }
 
 .button {
+    font-family: 'SCE', 'SCE', 'SCE', sans-serif;
     text-align: center;
     display: inline-block;
-    padding: 2px;
+    padding: 1px;
     background-color: #007bff;
     color: white;
     text-decoration: none;
-    border-radius: 5px;
-    font-family: sans-serif;
-    font-weight: 700;
+    border-radius: 2px;
+    font-weight: 400;
   }
   
   .button:hover {
     background-color: #0056b3;
   }
 
+.socials img{
+    width: 24px;
+    margin: 2px;
+}
+
 /* Colunas */
+.homecolumns {
+    display: grid;
+    grid-template-columns: 7fr 3fr;
+    column-gap: 10px;
+}
+.homecolumns img{
+    object-fit: cover;  
+    break-inside: avoid;
+}
+
 .dualcolumns {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    column-gap: 30px;
+    column-gap: 10px;
 }
+
 .dualcolumns img{
     width: 100%;
     object-fit: cover;
@@ -176,17 +221,25 @@ a {
 
 /* Card de posts */
 .mycard {
-    border-radius : 15px;
-    background-color: rgb(75, 130, 233);
+    border-radius: 5px;
+    background-color: rgba(43, 53, 63, 0.301);
     padding: 15px;
     margin-top: 12px;
     margin-bottom: 12px;
+    line-height: 1;
 }
 .mycard img {
-    border-radius : 8px;
+    border-radius: 2px;
     width: 100%;
     height: 100px;
     object-fit: cover;
+    padding-bottom: 15px;
+}
+.mycard h2 {
+    margin-bottom: 12px;
+}
+.mycard h3 {
+    margin-bottom: 7px;
 }
 
 
@@ -208,6 +261,13 @@ a {
 }
 
 
+.division {
+    background-color: rgba(43, 53, 63, 0.301);
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 5px;
+}
+
 /* My Art */
 .gallery {
     column-count: 3;
@@ -215,9 +275,9 @@ a {
     padding-top: 10px;
 }
 .myart {
-    outline: #0056b3;
-    background-color: rgb(61, 6, 2);
-    border-radius: 15px;
+    outline: #3000b3;
+    background-color: rgba(43, 53, 63, 0.301);
+    border-radius: 5px;
     padding: 15px;
 
     width: 100%;
@@ -229,15 +289,27 @@ a {
 .myart img {
     width: 100%;
     object-fit: cover;
-    border-radius: 10px;
+    border-radius: 2px;
 }
 
+.myaudio {
+    outline: #3000b3;
+    background-color: rgba(43, 53, 63, 0.301);
+    border-radius: 5px;
+    padding: 15px;
+
+    width: 100%;
+    display: inline-block;
+    margin-bottom: 10px;
+
+    break-inside: avoid;
+}
 
 
 
 /* Rodapé */
 footer {
-    background-color: #252525;
+    background-color:  #111016;
     color: white;
 
     padding: 10px;

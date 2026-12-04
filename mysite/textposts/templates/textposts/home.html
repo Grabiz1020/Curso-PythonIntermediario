@@ -3,31 +3,54 @@
 {% block title %} Grabiz Gallery - Homepage {% endblock %}
 
 {% block content %}
-<div>
-    <h1 style="text-align: center;">Bem Vindo ao Grabiz Gallery!</h1>
+<h1>Bem Vindo ao Grabiz Gallery!</h1>
+<div class="homecolumns">
+    <div>
 
-    <div class="pagebar">
+    <div class="pagebar" style="margin-bottom: 10px;">
         <a class="button" style="width: 100%;" href='/about'>Sobre Mim</a>
-        <a class="button" style="width: 100%;" href='/art'>Galeria de Imagens</a>
-        <a class="button" style="width: 100%;" href='/audio'>Playlist de Áudio</a>
-        <a class="button" style="width: 100%;" href='/text'>Postagens de Texto</a>
+        <a class="button" style="width: 100%;" href='/art'>Galeria</a>
+        <a class="button" style="width: 100%;" href='/audio'>Playlist</a>
+        <a class="button" style="width: 100%;" href='/text'>Postagens</a>
     </div>
     
-    <p>      
-Oi! Meu nome é Gabriel.
-Esse é um canto para guardar imagens e falar algumas coisas que passam pela minha cabeça. Basicamente um cartão de visitas digital. Só para constar, o site foi desenvolvido pensando em usuários no PC, tem gifs e imagens que não são tão otimizadas assim e o conteúdo é livre SFW. Então, sinta-se à vontade!    </p>
-    <img src="/media/images/site_assets/about_profile.jpg" alt=" Banner" style="width: 100%; height: 150px;">
+    <p class="division">Oi! Meu nome é Gabriel.
+Esse é um canto para guardar imagens e falar algumas coisas que passam pela minha cabeça. Basicamente um cartão de visitas digital. Só para constar, o site foi desenvolvido pensando em usuários no PC, tem gifs e imagens que não são tão otimizadas assim e o conteúdo é livre SFW. Então, sinta-se à vontade!
+Se quiser usar alguma coisa aqui, só dê os créditos, pls :)
 
-    <div class="dualcolumns">
+</p>
+    <img src="/media/images/site_assets/about_profile.jpg" alt=" Banner" style="width: 100%; height: 310px;">
+    <div class="socials">
+        <h2>Redes</h2>
+        <a href="https://www.youtube.com/@gabrielmenezesoliveira994" target="_blank">
+            <img src="/media/images/site_assets/icons/icon_youtube.png" alt="youtube">
+        </a>
+        <a href="https://www.instagram.com/gabrielgrabiz/" target="_blank">
+            <img src="/media/images/site_assets/icons/icon_instagram.png" alt="instagram">
+        </a>
+        <a href="https://www.linkedin.com/in/gabriel-menezes-oliveira-32386430b/" target="_blank">
+            <img src="/media/images/site_assets/icons/icon_linkedin.png" alt="linkedin">    
+        </a>
+        <a href="https://x.com/GabrielMO_1020" target="_blank">
+            <img src="/media/images/site_assets/icons/icon_twitter.png" alt="twitter">
+        </a>
+        <a href="https://steamcommunity.com/id/grabiz/" target="_blank">
+            <img src="/media/images/site_assets/icons/icon_steam.png" alt="steam">
+        </a>
+        <a href="https://github.com/Grabiz1020" target="_blank">
+            <img src="/media/images/site_assets/icons/icon_github.png" alt="github">
+        </a>
+    </div>
+    </div>
+    <div>
+    <h2>Última Arte</h2>
     {% if image %}
     {% if image.visible %}
-    <div>
-        <h2>Última Arte</h2>
+    <div class="myart" style="margin-bottom: 25px;">
         <a href="/art">
-            <div class="slideup" style="padding-top: 10px;">
+            <div class="slideup">
                 <img src="{{ image.image.url }}" alt="{{ image.title }}" style="height: 200px;">
                 <p>{{ image.title }}</p>
-                <p>{{ image.text }}</p>
             </div>
         </a>
     </div>
@@ -51,36 +74,13 @@ Esse é um canto para guardar imagens e falar algumas coisas que passam pela min
         <div>
             <h2>{{ post.title }}</h2>
             <h3>{{ post.subtitle }}</h3>
-            <span>{{ post.date }}</span>
-            <h6>{{ post.text|truncatechars:200 }}</h6>
+            <p style="font-size: 17px;">{{ post.date }}</p>
         </div>
     </a>
     </div>
     </div>
     {% endif %}
     {% endif %}
-    </div>
-    
-    <div>
-        <h2>Redes</h2>
-        <a href="https://www.youtube.com/@gabrielmenezesoliveira994" target="_blank">
-            <img src="/media/images/site_assets/icons/icon_youtube.png" alt="youtube">
-        </a>
-        <a href="https://www.instagram.com/gabrielgrabiz/" target="_blank">
-            <img src="/media/images/site_assets/icons/icon_instagram.png" alt="instagram">
-        </a>
-        <a href="https://www.linkedin.com/in/gabriel-menezes-oliveira-32386430b/" target="_blank">
-            <img src="/media/images/site_assets/icons/icon_linkedin.png" alt="linkedin">    
-        </a>
-        <a href="https://x.com/GabrielMO_1020" target="_blank">
-            <img src="/media/images/site_assets/icons/icon_twitter.png" alt="twitter">
-        </a>
-        <a href="https://steamcommunity.com/id/grabiz/" target="_blank">
-            <img src="/media/images/site_assets/icons/icon_steam.png" alt="steam">
-        </a>
-        <a href="https://github.com/Grabiz1020" target="_blank">
-            <img src="/media/images/site_assets/icons/icon_github.png" alt="github">
-        </a>
     </div>
 </div>
 
