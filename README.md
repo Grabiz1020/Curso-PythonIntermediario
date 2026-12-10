@@ -14,4 +14,6 @@ Tópicos abordados no curso:
 	-CRUD
 	-API Rest
 	-Deploy
-	(Que emocionante! :D)
+	(Que emocionante! :D
+ 
+PS: O repo que realmente estou usando é uma cópia desse que está um pouco mais na frente. Fiz isso pq deu uns problemas doidos com o gif de 200 mil gigas que tentei dar push.
